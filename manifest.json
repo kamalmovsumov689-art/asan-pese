@@ -1,0 +1,34 @@
+{
+  "name": "ASAN PEŞƏ",
+  "short_name": "ASAN PEŞƏ",
+  "description": "Azərbaycanda ustaları tapmaq və rezervasiya etmək üçün mobil-first marketplace platforması.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "az",
+  "background_color": "#F6F7F9",
+  "theme_color": "#0A84FF",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Usta axtar",
+      "short_name": "Axtar",
+      "url": "/?page=search",
+      "icons": [{ "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Rezervlərim",
+      "short_name": "Rezervlər",
+      "url": "/?page=bookings",
+      "icons": [{ "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}
